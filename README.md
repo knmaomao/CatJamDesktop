@@ -1,4 +1,4 @@
-# 🐱 CatJamDesktop
+# CatJamDesktop
 
 Um overlay transparente para Windows do clássico meme **CatJam** que captura o áudio do sistema em tempo real, detecta o ritmo (BPM) e sincroniza a velocidade da animação com a música que está tocando no seu PC (Spotify, navegador, players locais, etc.).
 
@@ -8,7 +8,7 @@ Um overlay transparente para Windows do clássico meme **CatJam** que captura o 
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 * **Sincronização de BPM em tempo real:** Analisa a saída de áudio do Windows via loopback (WASAPI) e ajusta a velocidade do vídeo dinamicamente conforme a batida da música.
 * **Overlay transparente e leve:** Fica sobreposto na área de trabalho sem atrapalhar o uso de outros programas ou jogos.
@@ -16,7 +16,7 @@ Um overlay transparente para Windows do clássico meme **CatJam** que captura o 
 
 ---
 
-## 📥 Instalação (Recomendado)
+## Instalação
 
 Para apenas instalar e usar sem precisar compilar o código:
 
@@ -30,16 +30,15 @@ Para apenas instalar e usar sem precisar compilar o código:
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **C# / WPF (.NET 10)** — Interface gráfica e gerenciamento da janela transparente.
 * **NAudio** — Captura de áudio em loopback (WASAPI) e processamento de batidas.
 * **Microsoft WebView2** — Renderização fluida do vídeo em `.webm` com canal alfa (transparência).
-* **Inno Setup** — Empacotamento e criação do instalador para Windows.
 
 ---
 
-## 💻 Como Compilar o Código-Fonte
+## Compilar o Código-Fonte
 
 Se quiser modificar ou compilar o projeto por conta própria:
 
